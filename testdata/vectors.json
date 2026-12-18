@@ -1,0 +1,71 @@
+{
+  "notice": "Offline only. Never deploy this publicly known key or send these expired requests.",
+  "environment": "test",
+  "host": "edu.example.invalid:8443",
+  "publicKey": "S70EkHeAU5jOOysxqQZp8vagFuHQssLEgKbO/E0yujY=",
+  "state": "AcXLq3QmnmymID-7sCXwicnZkfdyQT6u8k1iaPUsGJM",
+  "verifier": "_TR3m5xPwdMk0QyLg81j31OftaSsldkeDE-VoO0S_9I",
+  "challenge": "fIyN0hCvHYUz8zKgGqRrywOeu7-LljQ5bf_w19mzKzQ",
+  "vectors": [
+    {
+      "method": "POST",
+      "path": "/api/public/user/account/login_auto",
+      "body": "{\"ticket\":\"alt1_u_q0IG0Y4ikp2blysmdoGh8K3IcKWBEjJcvf1WvgqSk\",\"verifier\":\"_TR3m5xPwdMk0QyLg81j31OftaSsldkeDE-VoO0S_9I\"}",
+      "authorization": "",
+      "ts": "1700000000",
+      "nonce": "zKo960h3NkURJldXUw4_n0XuhUAoIqvH",
+      "bodyDigest": "RK5-qt7g3mOJV1h7I1B6qv8-hDWGcAMNnvIJahOVnPk",
+      "authorizationDigest": "47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU",
+      "message": "al-solution\ntest\nedu.example.invalid:8443\nPOST\n/api/public/user/account/login_auto\nRK5-qt7g3mOJV1h7I1B6qv8-hDWGcAMNnvIJahOVnPk\n47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU\n1700000000\nzKo960h3NkURJldXUw4_n0XuhUAoIqvH",
+      "proof": "BoSZY9+8o7LxqBM7ZYj6dLhUSSEALSA+pu5m8QS5eG7cWQ7ofsY5wTQvpu2mTEtqdo9oYnHk0/LviV+OGnVzCQ=="
+    },
+    {
+      "method": "GET",
+      "path": "/api/user/self",
+      "body": "",
+      "authorization": "Bearer mvp_v1_eydOAbdhAmjdywvVscPyuf-Fef_LQL3dFe769BnsD5Y",
+      "ts": "1700000000",
+      "nonce": "tZs5Z0FOOcDe0bRFExdXJzUDDSWro66X",
+      "bodyDigest": "47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU",
+      "authorizationDigest": "zxwRsquD35Y7yfWahBzhOKCsAOuOqGkMHdIimQY5HVo",
+      "message": "al-solution\ntest\nedu.example.invalid:8443\nGET\n/api/user/self\n47DEQpj8HBSa-_TImW-5JCeuQeRkm5NMpJWZG3hSuFU\nzxwRsquD35Y7yfWahBzhOKCsAOuOqGkMHdIimQY5HVo\n1700000000\ntZs5Z0FOOcDe0bRFExdXJzUDDSWro66X",
+      "proof": "wzUftbJ8zdTlae2Ckb+6OTKZ4/ue0UoUMuuHAoOlHtkRx8pQ+i+iTmjarqXasD9jFykWL/x0Cy/hS7D9RojeBg=="
+    },
+    {
+      "method": "POST",
+      "path": "/api/user_refresh",
+      "body": "{}",
+      "authorization": "Bearer mvp_v1_eydOAbdhAmjdywvVscPyuf-Fef_LQL3dFe769BnsD5Y",
+      "ts": "1700000000",
+      "nonce": "6SXzx0XQqxYUByPLqRy9PakejFSMQ0fD",
+      "bodyDigest": "RBNvo1WzZ4oRRq0W9-hknpT7T8If536DEMBg9hyq_4o",
+      "authorizationDigest": "zxwRsquD35Y7yfWahBzhOKCsAOuOqGkMHdIimQY5HVo",
+      "message": "al-solution\ntest\nedu.example.invalid:8443\nPOST\n/api/user_refresh\nRBNvo1WzZ4oRRq0W9-hknpT7T8If536DEMBg9hyq_4o\nzxwRsquD35Y7yfWahBzhOKCsAOuOqGkMHdIimQY5HVo\n1700000000\n6SXzx0XQqxYUByPLqRy9PakejFSMQ0fD",
+      "proof": "+Qo+p/NPwowtukaSyivV4AltRNQ+N+NUOhIoSwKexVdYK3BEE9qYtHCX3m6EsqIxTwqe/z7g7wBnPylRe3BpAQ=="
+    },
+    {
+      "method": "POST",
+      "path": "/api/user/alliance_logout",
+      "body": "{}",
+      "authorization": "Bearer mvp_v1_eydOAbdhAmjdywvVscPyuf-Fef_LQL3dFe769BnsD5Y",
+      "ts": "1700000000",
+      "nonce": "SRbS0lGKRHrMQZSNkTt4o1Ss0PnWkvS8",
+      "bodyDigest": "RBNvo1WzZ4oRRq0W9-hknpT7T8If536DEMBg9hyq_4o",
+      "authorizationDigest": "zxwRsquD35Y7yfWahBzhOKCsAOuOqGkMHdIimQY5HVo",
+      "message": "al-solution\ntest\nedu.example.invalid:8443\nPOST\n/api/user/alliance_logout\nRBNvo1WzZ4oRRq0W9-hknpT7T8If536DEMBg9hyq_4o\nzxwRsquD35Y7yfWahBzhOKCsAOuOqGkMHdIimQY5HVo\n1700000000\nSRbS0lGKRHrMQZSNkTt4o1Ss0PnWkvS8",
+      "proof": "9y+RB7AftFnAnuJZ6k8P7heTuebKRi38zt6K3Q6LlCBLwaOt5jeq1zGtQ73cjWdyb2a6QOBBLkHrHNhSe5AHBQ=="
+    },
+    {
+      "method": "POST",
+      "path": "/v1/text/generate",
+      "body": "{\"agent_id\":101,\"text\":\"规划：第一周\\n复习 A+B\"}",
+      "authorization": "Bearer mvp_v1_eydOAbdhAmjdywvVscPyuf-Fef_LQL3dFe769BnsD5Y",
+      "ts": "1700000000",
+      "nonce": "Kr0HzPF0xBYxb4XhHTxcpKsfIKUD4ZdX",
+      "bodyDigest": "8P21mwId77BxD2xk7u7chbfeeDfJ2WMTRa4abz9IkbI",
+      "authorizationDigest": "zxwRsquD35Y7yfWahBzhOKCsAOuOqGkMHdIimQY5HVo",
+      "message": "al-solution\ntest\nedu.example.invalid:8443\nPOST\n/v1/text/generate\n8P21mwId77BxD2xk7u7chbfeeDfJ2WMTRa4abz9IkbI\nzxwRsquD35Y7yfWahBzhOKCsAOuOqGkMHdIimQY5HVo\n1700000000\nKr0HzPF0xBYxb4XhHTxcpKsfIKUD4ZdX",
+      "proof": "tEytqXE9V8b3OCnprVoxMol8m/STQyJDNGtNfWr5gQz7xbtbPDwKm9Q0UkHHBW5gzJtMjz5iH1oHe36QVs+qDA=="
+    }
+  ]
+}
